@@ -1,0 +1,2213 @@
+{
+ "id": "state-of-cms-2026",
+ "version": 10,
+ "locale": "en",
+ "title": "State of CMS 2026",
+ "intro": {
+  "lead": "Tell us how you make and manage websites. Your answers show which CMSs people choose, why they switch CMS and which problems they have.",
+  "facts": [
+   {
+    "text": "About 10 minutes"
+   },
+   {
+    "text": "No email, name or account needed"
+   }
+  ],
+  "footer": "All answers are autosaved in your browser."
+ },
+ "tracks": {
+  "editorial": {
+   "q": "role",
+   "in": [
+    "editor"
+   ]
+  },
+  "full": {
+   "not": {
+    "track": "editorial"
+   }
+  }
+ },
+ "lists": {
+  "cms": [
+   {
+    "id": "wordpress",
+    "label": "WordPress",
+    "group": "allInOne"
+   },
+   {
+    "id": "drupal",
+    "label": "Drupal",
+    "group": "allInOne"
+   },
+   {
+    "id": "hubspot",
+    "label": "HubSpot CMS",
+    "group": "allInOne"
+   },
+   {
+    "id": "webflow",
+    "label": "Webflow",
+    "group": "builder"
+   },
+   {
+    "id": "bitrix",
+    "label": "1C-Bitrix",
+    "group": "allInOne",
+    "regional": true
+   },
+   {
+    "id": "aem",
+    "label": "Adobe Experience Manager",
+    "group": "allInOne",
+    "noPin": true
+   },
+   {
+    "id": "joomla",
+    "label": "Joomla",
+    "group": "allInOne"
+   },
+   {
+    "id": "typo3",
+    "label": "TYPO3",
+    "group": "allInOne"
+   },
+   {
+    "id": "contentful",
+    "label": "Contentful",
+    "group": "headless"
+   },
+   {
+    "id": "framer",
+    "label": "Framer",
+    "group": "builder"
+   },
+   {
+    "id": "tilda",
+    "label": "Tilda",
+    "group": "builder",
+    "regional": true
+   },
+   {
+    "id": "wix",
+    "label": "Wix",
+    "group": "builder"
+   },
+   {
+    "id": "squarespace",
+    "label": "Squarespace",
+    "group": "builder"
+   },
+   {
+    "id": "dle",
+    "label": "DataLife Engine",
+    "group": "allInOne",
+    "regional": true
+   },
+   {
+    "id": "sanity",
+    "label": "Sanity",
+    "group": "headless"
+   },
+   {
+    "id": "blogger",
+    "label": "Blogger",
+    "group": "allInOne",
+    "noPin": true
+   },
+   {
+    "id": "sitecore",
+    "label": "Sitecore",
+    "group": "allInOne"
+   },
+   {
+    "id": "storyblok",
+    "label": "Storyblok",
+    "group": "headless"
+   },
+   {
+    "id": "liferay",
+    "label": "Liferay",
+    "group": "allInOne"
+   },
+   {
+    "id": "craft",
+    "label": "Craft CMS",
+    "group": "allInOne"
+   },
+   {
+    "id": "godaddy",
+    "label": "GoDaddy Website Builder",
+    "group": "builder",
+    "noPin": true
+   },
+   {
+    "id": "dnn",
+    "label": "DNN",
+    "group": "allInOne"
+   },
+   {
+    "id": "prismic",
+    "label": "Prismic",
+    "group": "headless"
+   },
+   {
+    "id": "kentico",
+    "label": "Kentico Xperience",
+    "group": "allInOne"
+   },
+   {
+    "id": "ghost",
+    "label": "Ghost",
+    "group": "allInOne"
+   },
+   {
+    "id": "optimizely",
+    "label": "Optimizely CMS (Episerver)",
+    "group": "allInOne"
+   },
+   {
+    "id": "sitefinity",
+    "label": "Progress Sitefinity",
+    "group": "allInOne"
+   },
+   {
+    "id": "expressionengine",
+    "label": "ExpressionEngine",
+    "group": "allInOne"
+   },
+   {
+    "id": "duda",
+    "label": "Duda",
+    "group": "builder"
+   },
+   {
+    "id": "builderio",
+    "label": "Builder.io",
+    "group": "headless"
+   },
+   {
+    "id": "mobirise",
+    "label": "Mobirise",
+    "group": "builder"
+   },
+   {
+    "id": "contao",
+    "label": "Contao",
+    "group": "allInOne"
+   },
+   {
+    "id": "pimcore",
+    "label": "Pimcore",
+    "group": "allInOne"
+   },
+   {
+    "id": "datocms",
+    "label": "DatoCMS",
+    "group": "headless"
+   },
+   {
+    "id": "october",
+    "label": "October CMS",
+    "group": "allInOne"
+   },
+   {
+    "id": "concrete",
+    "label": "Concrete CMS",
+    "group": "allInOne"
+   },
+   {
+    "id": "spip",
+    "label": "SPIP",
+    "group": "allInOne"
+   },
+   {
+    "id": "brightspot",
+    "label": "Brightspot",
+    "group": "allInOne"
+   },
+   {
+    "id": "strapi",
+    "label": "Strapi",
+    "group": "headless"
+   },
+   {
+    "id": "magnolia",
+    "label": "Magnolia",
+    "group": "allInOne"
+   },
+   {
+    "id": "weebly",
+    "label": "Weebly",
+    "group": "builder"
+   },
+   {
+    "id": "statamic",
+    "label": "Statamic",
+    "group": "allInOne"
+   },
+   {
+    "id": "umbraco",
+    "label": "Umbraco",
+    "group": "allInOne"
+   },
+   {
+    "id": "silverstripe",
+    "label": "Silverstripe",
+    "group": "allInOne"
+   },
+   {
+    "id": "plone",
+    "label": "Plone",
+    "group": "allInOne"
+   },
+   {
+    "id": "readdy",
+    "label": "Readdy",
+    "group": "builder"
+   },
+   {
+    "id": "processwire",
+    "label": "ProcessWire",
+    "group": "allInOne"
+   },
+   {
+    "id": "hygraph",
+    "label": "Hygraph",
+    "group": "headless"
+   },
+   {
+    "id": "microcms",
+    "label": "microCMS",
+    "group": "headless",
+    "regional": true
+   },
+   {
+    "id": "cmsms",
+    "label": "CMS Made Simple",
+    "group": "allInOne"
+   },
+   {
+    "id": "studio",
+    "label": "STUDIO",
+    "group": "builder",
+    "regional": true
+   },
+   {
+    "id": "kirby",
+    "label": "Kirby",
+    "group": "allInOne"
+   },
+   {
+    "id": "contentstack",
+    "label": "Contentstack",
+    "group": "headless"
+   },
+   {
+    "id": "enonic",
+    "label": "Enonic",
+    "group": "headless"
+   },
+   {
+    "id": "payload",
+    "label": "Payload",
+    "group": "headless"
+   },
+   {
+    "id": "directus",
+    "label": "Directus",
+    "group": "headless"
+   },
+   {
+    "id": "keystone",
+    "label": "Keystone",
+    "group": "headless"
+   },
+   {
+    "id": "decap",
+    "label": "Decap CMS",
+    "group": "git"
+   },
+   {
+    "id": "sveltia",
+    "label": "Sveltia CMS",
+    "group": "git"
+   },
+   {
+    "id": "tina",
+    "label": "TinaCMS",
+    "group": "git"
+   },
+   {
+    "id": "keystatic",
+    "label": "Keystatic",
+    "group": "git"
+   },
+   {
+    "id": "cloudcannon",
+    "label": "CloudCannon",
+    "group": "git"
+   },
+   {
+    "id": "frontmatter",
+    "label": "Front Matter CMS",
+    "group": "git"
+   },
+   {
+    "id": "pagescms",
+    "label": "Pages CMS",
+    "group": "git"
+   }
+  ],
+  "cmsExtras": [
+   {
+    "id": "custom",
+    "label": "Custom-built CMS"
+   },
+   {
+    "id": "static",
+    "label": "Static site, no CMS"
+   },
+   {
+    "id": "aiBuilt",
+    "label": "AI-built site, no CMS"
+   }
+  ],
+  "reasons": [
+   {
+    "id": "cost",
+    "label": "Cost"
+   },
+   {
+    "id": "devExperience",
+    "label": "Developer experience"
+   },
+   {
+    "id": "editingExperience",
+    "label": "Editing experience for non-developers"
+   },
+   {
+    "id": "performance",
+    "label": "Performance"
+   },
+   {
+    "id": "aiFeatures",
+    "label": "AI features"
+   },
+   {
+    "id": "security",
+    "label": "Security"
+   },
+   {
+    "id": "maintenance",
+    "label": "Maintenance (updates, plugins)"
+   },
+   {
+    "id": "headless",
+    "label": "Wanted headless (API-first)"
+   },
+   {
+    "id": "visualEditing",
+    "label": "Wanted visual editing"
+   },
+   {
+    "id": "gitContent",
+    "label": "Wanted content as files in Git"
+   },
+   {
+    "id": "databaseContent",
+    "label": "Wanted content in a database"
+   },
+   {
+    "id": "goStatic",
+    "label": "Wanted a static site with no CMS"
+   },
+   {
+    "id": "hosting",
+    "label": "Changed hosting"
+   },
+   {
+    "id": "lockIn",
+    "label": "Vendor lock-in"
+   },
+   {
+    "id": "dataOwnership",
+    "label": "Data ownership"
+   },
+   {
+    "id": "governance",
+    "label": "Doubts about the vendor's future"
+   },
+   {
+    "id": "localization",
+    "label": "Localization"
+   },
+   {
+    "id": "multiSite",
+    "label": "Multi-site"
+   },
+   {
+    "id": "decided",
+    "label": "The client or employer decided"
+   },
+   {
+    "id": "other",
+    "label": "Other",
+    "allowText": true
+   }
+  ]
+ },
+ "pages": [
+  {
+   "id": "about",
+   "section": "About you",
+   "heading": "About you",
+   "questions": [
+    {
+     "id": "role",
+     "number": "Q1",
+     "type": "single",
+     "label": "What is your role?",
+     "required": true,
+     "options": [
+      {
+       "id": "frontend",
+       "label": "Front-end developer"
+      },
+      {
+       "id": "fullstack",
+       "label": "Full-stack developer"
+      },
+      {
+       "id": "backend",
+       "label": "Back-end developer"
+      },
+      {
+       "id": "designer",
+       "label": "Designer"
+      },
+      {
+       "id": "editor",
+       "label": "Content editor or marketer"
+      },
+      {
+       "id": "founder",
+       "label": "Founder or business owner"
+      },
+      {
+       "id": "pm",
+       "label": "Product or project manager"
+      },
+      {
+       "id": "student",
+       "label": "Student"
+      },
+      {
+       "id": "other",
+       "label": "Other",
+       "allowText": true
+      }
+     ]
+    },
+    {
+     "id": "years",
+     "number": "Q2",
+     "type": "single",
+     "label": "How many years of experience do you have with websites?",
+     "help": "Building or managing websites.",
+     "required": true,
+     "options": [
+      {
+       "id": "lt1",
+       "label": "Less than 1"
+      },
+      {
+       "id": "y1to2",
+       "label": "1–2"
+      },
+      {
+       "id": "y3to5",
+       "label": "3–5"
+      },
+      {
+       "id": "y6to10",
+       "label": "6–10"
+      },
+      {
+       "id": "y11to20",
+       "label": "11–20"
+      },
+      {
+       "id": "gt20",
+       "label": "More than 20"
+      }
+     ]
+    },
+    {
+     "id": "workplace",
+     "number": "Q3",
+     "type": "single",
+     "label": "Who do you make websites for?",
+     "required": true,
+     "options": [
+      {
+       "id": "freelance",
+       "label": "Clients, as a freelancer"
+      },
+      {
+       "id": "agency",
+       "label": "Clients, at an agency"
+      },
+      {
+       "id": "inhouse",
+       "label": "My company or employer (in-house)"
+      },
+      {
+       "id": "personal",
+       "label": "Myself (personal or hobby)"
+      },
+      {
+       "id": "studying",
+       "label": "I'm studying at school or university"
+      }
+     ]
+    },
+    {
+     "id": "orgSize",
+     "number": "Q4",
+     "type": "single",
+     "label": "How many people work at your company?",
+     "help": "Freelancers: select “Only me”.",
+     "required": true,
+     "visibleIf": {
+      "not": {
+       "q": "workplace",
+       "in": [
+        "personal",
+        "studying"
+       ]
+      }
+     },
+     "options": [
+      {
+       "id": "solo",
+       "label": "Only me"
+      },
+      {
+       "id": "s2to10",
+       "label": "2–10"
+      },
+      {
+       "id": "s11to50",
+       "label": "11–50"
+      },
+      {
+       "id": "s51to250",
+       "label": "51–250"
+      },
+      {
+       "id": "s251to1000",
+       "label": "251–1,000"
+      },
+      {
+       "id": "gt1000",
+       "label": "More than 1,000"
+      }
+     ]
+    },
+    {
+     "id": "sites",
+     "number": "Q5",
+     "type": "single",
+     "label": "How many websites do you work on now?",
+     "required": true,
+     "options": [
+      {
+       "id": "none",
+       "label": "None now"
+      },
+      {
+       "id": "one",
+       "label": "1"
+      },
+      {
+       "id": "s2to5",
+       "label": "2–5"
+      },
+      {
+       "id": "s6to20",
+       "label": "6–20"
+      },
+      {
+       "id": "s21to100",
+       "label": "21–100"
+      },
+      {
+       "id": "gt100",
+       "label": "More than 100"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "number": "Q6",
+     "type": "select",
+     "label": "In which region do you live?",
+     "options": [
+      {
+       "id": "europe",
+       "label": "Europe"
+      },
+      {
+       "id": "northAmerica",
+       "label": "North America"
+      },
+      {
+       "id": "latinAmerica",
+       "label": "Latin America"
+      },
+      {
+       "id": "asia",
+       "label": "Asia"
+      },
+      {
+       "id": "africa",
+       "label": "Africa"
+      },
+      {
+       "id": "oceania",
+       "label": "Oceania"
+      }
+     ]
+    },
+    {
+     "id": "usesCms",
+     "number": "Q7",
+     "type": "single",
+     "label": "Have you built or managed websites with a CMS in the last 12 months?",
+     "required": true,
+     "gate": true,
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes"
+      },
+      {
+       "id": "no",
+       "label": "No"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "if": {
+      "q": "usesCms",
+      "in": [
+       "no"
+      ]
+     },
+     "goto": "noCms"
+    },
+    {
+     "if": {
+      "q": "usesCms",
+      "in": [
+       "yes"
+      ]
+     },
+     "goto": "cmsKnown"
+    }
+   ]
+  },
+  {
+   "id": "noCms",
+   "section": "No CMS this year",
+   "heading": "No CMS this year",
+   "questions": [
+    {
+     "id": "contentInstead",
+     "number": "Q8",
+     "type": "multi",
+     "label": "How do you manage website content without a CMS?",
+     "required": true,
+     "options": [
+      {
+       "id": "hardcoded",
+       "label": "In the code (templates or components)"
+      },
+      {
+       "id": "markdown",
+       "label": "Markdown or MDX files in the repository"
+      },
+      {
+       "id": "spreadsheet",
+       "label": "A spreadsheet, Notion or Airtable"
+      },
+      {
+       "id": "aiTool",
+       "label": "I tell an AI tool to change the site (Lovable, v0, Claude Code or similar)"
+      },
+      {
+       "id": "someoneElse",
+       "label": "Someone else manages it"
+      },
+      {
+       "id": "none",
+       "label": "I don't manage website content",
+       "exclusive": true
+      },
+      {
+       "id": "other",
+       "label": "Other",
+       "allowText": true
+      }
+     ]
+    },
+    {
+     "id": "whyNoCms",
+     "number": "Q9",
+     "type": "multi",
+     "label": "Why did you not use a CMS?",
+     "options": [
+      {
+       "id": "rarelyChange",
+       "label": "My sites do not change much"
+      },
+      {
+       "id": "codeFaster",
+       "label": "It is faster to edit the code"
+      },
+      {
+       "id": "complexity",
+       "label": "A CMS is too complex for my needs"
+      },
+      {
+       "id": "cost",
+       "label": "Cost"
+      },
+      {
+       "id": "aiTool",
+       "label": "An AI tool makes the changes for me"
+      },
+      {
+       "id": "noFit",
+       "label": "I did not find a CMS that fits"
+      },
+      {
+       "id": "other",
+       "label": "Other",
+       "allowText": true
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "goto": "wrapUp"
+    }
+   ]
+  },
+  {
+   "id": "cmsKnown",
+   "section": "Your experience",
+   "heading": "Your experience",
+   "questions": [
+    {
+     "id": "cmsKnown",
+     "number": "Q10",
+     "type": "cmsPicker",
+     "label": "Which CMSs have you heard about or used in the last 10 years?",
+     "help": "",
+     "required": true,
+     "list": "cms",
+     "otherLabel": "Other CMSs",
+     "customSlots": 5
+    }
+   ],
+   "next": [
+    {
+     "goto": "cmsExperience"
+    }
+   ]
+  },
+  {
+   "id": "cmsExperience",
+   "section": "Your experience",
+   "heading": "{row}",
+   "repeatFor": {
+    "answer": "cmsKnown"
+   },
+   "questions": [
+    {
+     "id": "experience",
+     "number": "Q11",
+     "type": "matrix",
+     "label": "What is your experience with {row}?",
+     "required": true,
+     "rowsFrom": {
+      "answer": "cmsKnown"
+     },
+     "columns": [
+      {
+       "id": "usedYes",
+       "label": "Used it, would use again"
+      },
+      {
+       "id": "usedNo",
+       "label": "Used it, would not use again"
+      },
+      {
+       "id": "wantTry",
+       "label": "Heard of it, would like to learn"
+      },
+      {
+       "id": "notInterested",
+       "label": "Heard of it, not interested"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "goto": "cmsUse"
+    }
+   ]
+  },
+  {
+   "id": "cmsUse",
+   "section": "Your experience, last 12 months",
+   "heading": "Your experience, last 12 months",
+   "questions": [
+    {
+     "id": "usedThisYear",
+     "number": "Q12",
+     "type": "multi",
+     "label": "Which of these did you use in the last 12 months?",
+     "help": "Static site: hand-coded or made with a site generator. AI-built: made with Lovable, v0 or a similar tool.",
+     "required": true,
+     "optionsFrom": [
+      {
+       "answer": "experience",
+       "where": [
+        "usedYes",
+        "usedNo"
+       ]
+      },
+      {
+       "list": "cmsExtras"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "goto": "cmsRating"
+    }
+   ]
+  },
+  {
+   "id": "cmsRating",
+   "section": "Your experience, last 12 months",
+   "heading": "{row}",
+   "repeatFor": {
+    "answer": "usedThisYear"
+   },
+   "questions": [
+    {
+     "id": "chooser",
+     "number": "Q13",
+     "type": "matrix",
+     "label": "Who chose {row}?",
+     "required": true,
+     "rowsFrom": {
+      "answer": "usedThisYear"
+     },
+     "columns": [
+      {
+       "id": "me",
+       "label": "I did"
+      },
+      {
+       "id": "team",
+       "label": "My team and I"
+      },
+      {
+       "id": "devOrAgency",
+       "label": "A developer or an agency"
+      },
+      {
+       "id": "management",
+       "label": "IT or management"
+      },
+      {
+       "id": "client",
+       "label": "The client"
+      },
+      {
+       "id": "unknown",
+       "label": "I don't know"
+      }
+     ]
+    },
+    {
+     "id": "happiness",
+     "number": "Q14",
+     "type": "matrix",
+     "label": "How happy are you with {row}?",
+     "required": true,
+     "layout": "scale",
+     "rowsFrom": {
+      "answer": "usedThisYear"
+     },
+     "columns": [
+      {
+       "id": "1",
+       "label": "Very unhappy"
+      },
+      {
+       "id": "2",
+       "label": "Unhappy"
+      },
+      {
+       "id": "3",
+       "label": "Neutral"
+      },
+      {
+       "id": "4",
+       "label": "Happy"
+      },
+      {
+       "id": "5",
+       "label": "Very happy"
+      }
+     ]
+    },
+    {
+     "id": "cmsComment",
+     "type": "longtext",
+     "label": "What do you like or not like about {row}?",
+     "rowsFrom": {
+      "answer": "usedThisYear"
+     }
+    },
+    {
+     "id": "architecture",
+     "number": "Q15",
+     "type": "matrix",
+     "label": "What type of CMS is {row}?",
+     "help": "Select how you use it.",
+     "required": true,
+     "gate": true,
+     "visibleIf": {
+      "track": "full"
+     },
+     "rowsFrom": {
+      "answer": "usedThisYear",
+      "omit": [
+       "static",
+       "aiBuilt"
+      ],
+      "omitGroups": [
+       "allInOne",
+       "builder",
+       "headless",
+       "git"
+      ]
+     },
+     "columns": [
+      {
+       "id": "allInOne",
+       "label": "Traditional",
+       "description": "The CMS stores the content and shows the pages. WordPress, Drupal, Joomla"
+      },
+      {
+       "id": "headless",
+       "label": "Headless",
+       "description": "The CMS stores the content. A separate frontend shows it. Contentful, Sanity, Strapi"
+      },
+      {
+       "id": "hybrid",
+       "label": "Hybrid",
+       "description": "The CMS shows pages and also sends content to other frontends. Craft CMS, Umbraco, Storyblok"
+      },
+      {
+       "id": "git",
+       "label": "Git-based",
+       "description": "The content is files in the code repository. Decap CMS, TinaCMS, Keystatic"
+      },
+      {
+       "id": "builder",
+       "label": "Site builder",
+       "description": "Design, content and hosting in one tool. Webflow, Wix, Squarespace"
+      },
+      {
+       "id": "unknown",
+       "label": "I don't know"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "goto": "switchCms"
+    }
+   ]
+  },
+  {
+   "id": "switchCms",
+   "section": "Switching CMS",
+   "heading": "Switching CMS",
+   "questions": [
+    {
+     "id": "switch",
+     "number": "Q16",
+     "type": "single",
+     "label": "Have you switched to a different CMS in the last 12 months?",
+     "required": true,
+     "gate": true,
+     "options": [
+      {
+       "id": "moved",
+       "label": "Yes, or I am switching now"
+      },
+      {
+       "id": "tried",
+       "label": "No, but I tried other CMSs"
+      },
+      {
+       "id": "stayed",
+       "label": "No, and I did not try other CMSs"
+      },
+      {
+       "id": "first",
+       "label": "I started to use a CMS for the first time"
+      }
+     ]
+    },
+    {
+     "id": "vendorChange",
+     "number": "Q17",
+     "type": "multi",
+     "label": "In the last 12 months, did a change at a CMS company make you think about leaving it?",
+     "help": "Select all that apply.",
+     "required": true,
+     "options": [
+      {
+       "id": "price",
+       "label": "Yes, a price change"
+      },
+      {
+       "id": "owner",
+       "label": "Yes, a new owner"
+      },
+      {
+       "id": "leaders",
+       "label": "Yes, decisions by its leaders"
+      },
+      {
+       "id": "license",
+       "label": "Yes, a license change"
+      },
+      {
+       "id": "other",
+       "label": "Yes, other",
+       "allowText": true
+      },
+      {
+       "id": "no",
+       "label": "No",
+       "exclusive": true
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "if": {
+      "q": "switch",
+      "in": [
+       "moved"
+      ]
+     },
+     "goto": "switching"
+    },
+    {
+     "if": {
+      "q": "switch",
+      "in": [
+       "tried"
+      ]
+     },
+     "goto": "trying"
+    },
+    {
+     "if": {
+      "q": "switch",
+      "in": [
+       "stayed",
+       "first"
+      ]
+     },
+     "goto": "build"
+    }
+   ]
+  },
+  {
+   "id": "switching",
+   "section": "Switching CMS",
+   "heading": "Switching CMS",
+   "questions": [
+    {
+     "id": "switchKind",
+     "number": "Q18",
+     "type": "single",
+     "label": "What type of switch was it?",
+     "required": true,
+     "options": [
+      {
+       "id": "migrated",
+       "label": "Existing sites: I moved their content to the new CMS"
+      },
+      {
+       "id": "newProjects",
+       "label": "New sites only: existing sites stay on the old CMS"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ]
+    },
+    {
+     "id": "movedFrom",
+     "number": "Q19",
+     "type": "single",
+     "label": "Which CMS did you switch from?",
+     "help": "If you switched more than once, select the most important one.",
+     "required": true,
+     "optionsFrom": [
+      {
+       "answer": "usedThisYear"
+      }
+     ]
+    },
+    {
+     "id": "movedTo",
+     "number": "Q20",
+     "type": "single",
+     "label": "Which CMS did you switch to?",
+     "required": true,
+     "optionsFrom": [
+      {
+       "answer": "usedThisYear",
+       "omit": [
+        "static"
+       ]
+      }
+     ],
+     "options": [
+      {
+       "id": "noCms",
+       "label": "No CMS"
+      },
+      {
+       "id": "staticFiles",
+       "label": "Static files"
+      }
+     ]
+    },
+    {
+     "id": "switchReasons",
+     "number": "Q21",
+     "type": "multi",
+     "label": "Why did you switch?",
+     "help": "Select up to 3.",
+     "required": true,
+     "validation": {
+      "maxSelected": 3
+     },
+     "optionsFrom": [
+      {
+       "list": "reasons"
+      }
+     ]
+    },
+    {
+     "id": "migrationEase",
+     "number": "Q22",
+     "type": "scale",
+     "label": "How easy was the migration?",
+     "visibleIf": {
+      "q": "switchKind",
+      "in": [
+       "migrated",
+       "both"
+      ]
+     },
+     "min": 1,
+     "max": 5,
+     "minLabel": "Very hard",
+     "maxLabel": "Very easy"
+    },
+    {
+     "id": "aiInMove",
+     "number": "Q23",
+     "type": "multi",
+     "label": "Did you use AI for the migration?",
+     "required": true,
+     "visibleIf": {
+      "q": "switchKind",
+      "in": [
+       "migrated",
+       "both"
+      ]
+     },
+     "options": [
+      {
+       "id": "content",
+       "label": "Yes, to convert or clean up content"
+      },
+      {
+       "id": "models",
+       "label": "Yes, to map content models from the old CMS to the new CMS"
+      },
+      {
+       "id": "scripts",
+       "label": "Yes, to write migration scripts or code",
+       "visibleIf": {
+        "track": "full"
+       }
+      },
+      {
+       "id": "templates",
+       "label": "Yes, to rebuild templates or frontend components",
+       "visibleIf": {
+        "track": "full"
+       }
+      },
+      {
+       "id": "redirects",
+       "label": "Yes, for redirects, URL mapping or SEO checks"
+      },
+      {
+       "id": "none",
+       "label": "No, I did not use AI",
+       "exclusive": true
+      }
+     ]
+    },
+    {
+     "id": "triedOthers",
+     "number": "Q24",
+     "type": "single",
+     "label": "Apart from {movedTo|the new CMS}, did you try other CMSs?",
+     "required": true,
+     "gate": true,
+     "options": [
+      {
+       "id": "yes",
+       "label": "Yes"
+      },
+      {
+       "id": "no",
+       "label": "No"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "if": {
+      "q": "triedOthers",
+      "in": [
+       "yes"
+      ]
+     },
+     "goto": "trying"
+    },
+    {
+     "if": {
+      "q": "triedOthers",
+      "in": [
+       "no"
+      ]
+     },
+     "goto": "build"
+    }
+   ]
+  },
+  {
+   "id": "trying",
+   "section": "Trying CMSs",
+   "heading": "Trying CMSs",
+   "questions": [
+    {
+     "id": "triedCms",
+     "number": "Q25",
+     "type": "single",
+     "label": "In the last 12 months, which CMS did you try most seriously?",
+     "required": true,
+     "optionsFrom": [
+      {
+       "answer": "cmsKnown",
+       "except": "movedTo"
+      }
+     ],
+     "options": [
+      {
+       "id": "other",
+       "label": "Other",
+       "allowText": true,
+       "cmsSearch": "cmsKnown"
+      }
+     ]
+    },
+    {
+     "id": "tryDepth",
+     "number": "Q26",
+     "type": "single",
+     "label": "How far did you go with it?",
+     "required": true,
+     "options": [
+      {
+       "id": "docs",
+       "label": "I read the docs or watched a demo"
+      },
+      {
+       "id": "prototype",
+       "label": "I made a local prototype"
+      },
+      {
+       "id": "side",
+       "label": "I used it in a side project"
+      },
+      {
+       "id": "production",
+       "label": "I used it in a client or production project"
+      }
+     ]
+    },
+    {
+     "id": "tryReasons",
+     "number": "Q27",
+     "type": "multi",
+     "label": "Why did you try it?",
+     "help": "Select up to 3.",
+     "required": true,
+     "validation": {
+      "maxSelected": 3
+     },
+     "optionsFrom": [
+      {
+       "list": "reasons"
+      }
+     ]
+    },
+    {
+     "id": "tryOutcome",
+     "number": "Q28",
+     "type": "single",
+     "label": "What did you decide?",
+     "required": true,
+     "options": [
+      {
+       "id": "adopting",
+       "label": "I will use it"
+      },
+      {
+       "id": "later",
+       "label": "I may use it later"
+      },
+      {
+       "id": "evaluating",
+       "label": "I did not decide yet"
+      },
+      {
+       "id": "against",
+       "label": "I will not use it"
+      }
+     ]
+    },
+    {
+     "id": "heldBack",
+     "number": "Q29",
+     "type": "longtext",
+     "label": "What stops you from using it?",
+     "visibleIf": {
+      "q": "tryOutcome",
+      "in": [
+       "later",
+       "evaluating",
+       "against"
+      ]
+     }
+    }
+   ],
+   "next": [
+    {
+     "goto": "build"
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "section": "Content",
+   "heading": "Content",
+   "questions": [
+    {
+     "id": "editors",
+     "number": "Q30",
+     "type": "single",
+     "label": "Who edits the content of your sites?",
+     "required": true,
+     "options": [
+      {
+       "id": "onlyDevs",
+       "label": "Only developers"
+      },
+      {
+       "id": "mostlyDevs",
+       "label": "Mostly developers, some non-developers"
+      },
+      {
+       "id": "mostlyNonDevs",
+       "label": "Mostly non-developers"
+      },
+      {
+       "id": "onlyNonDevs",
+       "label": "Only non-developers"
+      }
+     ]
+    },
+    {
+     "id": "editorCount",
+     "number": "Q31",
+     "type": "single",
+     "label": "How many people edit content on your sites?",
+     "required": true,
+     "options": [
+      {
+       "id": "one",
+       "label": "Only me"
+      },
+      {
+       "id": "e2to5",
+       "label": "2–5"
+      },
+      {
+       "id": "e6to20",
+       "label": "6–20"
+      },
+      {
+       "id": "e21to100",
+       "label": "21–100"
+      },
+      {
+       "id": "e100plus",
+       "label": "More than 100"
+      }
+     ]
+    },
+    {
+     "id": "wpEditor",
+     "number": "Q32",
+     "type": "multi",
+     "label": "Which editor do you use with WordPress?",
+     "help": "Select all that you use.",
+     "required": true,
+     "visibleIf": {
+      "q": "usedThisYear",
+      "in": [
+       "wordpress"
+      ]
+     },
+     "options": [
+      {
+       "id": "gutenberg",
+       "label": "Block editor (Gutenberg)"
+      },
+      {
+       "id": "elementor",
+       "label": "Elementor"
+      },
+      {
+       "id": "bricks",
+       "label": "Bricks"
+      },
+      {
+       "id": "divi",
+       "label": "Divi"
+      },
+      {
+       "id": "beaver",
+       "label": "Beaver Builder"
+      },
+      {
+       "id": "classic",
+       "label": "Classic editor"
+      },
+      {
+       "id": "other",
+       "label": "Other",
+       "allowText": true
+      },
+      {
+       "id": "unknown",
+       "label": "I don't know",
+       "exclusive": true
+      }
+     ]
+    },
+    {
+     "id": "pageTime",
+     "number": "Q33",
+     "type": "single",
+     "label": "When you need a new landing page, how long does it take until it is live?",
+     "required": true,
+     "options": [
+      {
+       "id": "lt1h",
+       "label": "Less than 1 hour"
+      },
+      {
+       "id": "lt1d",
+       "label": "Less than 1 day"
+      },
+      {
+       "id": "d1to3",
+       "label": "1–3 days"
+      },
+      {
+       "id": "d4to14",
+       "label": "4 days to 2 weeks"
+      },
+      {
+       "id": "gt2w",
+       "label": "More than 2 weeks"
+      },
+      {
+       "id": "unknown",
+       "label": "I don't know"
+      }
+     ]
+    },
+    {
+     "id": "opinions",
+     "number": "Q34",
+     "type": "matrix",
+     "label": "How much do you agree?",
+     "layout": "scale",
+     "rows": [
+      {
+       "id": "headlessConsider",
+       "label": "I am considering a headless CMS",
+       "visibleIf": {
+        "all": [
+         {
+          "track": "full"
+         },
+         {
+          "not": {
+           "any": [
+            {
+             "q": "usedThisYear",
+             "group": [
+              "headless"
+             ]
+            },
+            {
+             "q": "architecture",
+             "anyRow": [
+              "headless",
+              "hybrid"
+             ]
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "id": "nonDevsAi",
+       "label": "Non-developers can use AI in the CMSs I work with"
+      },
+      {
+       "id": "gitConsidered",
+       "label": "I have considered Git-based CMSs",
+       "visibleIf": {
+        "all": [
+         {
+          "track": "full"
+         },
+         {
+          "not": {
+           "any": [
+            {
+             "q": "usedThisYear",
+             "group": [
+              "git"
+             ]
+            },
+            {
+             "q": "architecture",
+             "anyRow": [
+              "git"
+             ]
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "id": "lockIn",
+       "label": "Vendor lock-in has an effect on which CMS I choose",
+       "visibleIf": {
+        "track": "full"
+       }
+      },
+      {
+       "id": "visualEditing",
+       "label": "Visual design/editing capabilities is a must-have"
+      }
+     ],
+     "columns": [
+      {
+       "id": "sd",
+       "label": "Strongly disagree"
+      },
+      {
+       "id": "d",
+       "label": "Disagree"
+      },
+      {
+       "id": "n",
+       "label": "Neutral"
+      },
+      {
+       "id": "a",
+       "label": "Agree"
+      },
+      {
+       "id": "sa",
+       "label": "Strongly agree"
+      },
+      {
+       "id": "dk",
+       "label": "Don't know"
+      }
+     ]
+    },
+    {
+     "id": "hosting",
+     "number": "Q35",
+     "type": "multi",
+     "label": "Where do your sites run?",
+     "help": "Select all that apply.",
+     "required": true,
+     "visibleIf": {
+      "track": "full"
+     },
+     "options": [
+      {
+       "id": "vendorCloud",
+       "label": "The CMS company's cloud"
+      },
+      {
+       "id": "managedWp",
+       "label": "Managed WordPress hosting"
+      },
+      {
+       "id": "edge",
+       "label": "Vercel, Netlify or Cloudflare"
+      },
+      {
+       "id": "bigCloud",
+       "label": "AWS, Azure or Google Cloud"
+      },
+      {
+       "id": "ownServer",
+       "label": "My own server"
+      },
+      {
+       "id": "shared",
+       "label": "Shared hosting"
+      },
+      {
+       "id": "other",
+       "label": "Other",
+       "allowText": true
+      },
+      {
+       "id": "unknown",
+       "label": "I don't know",
+       "exclusive": true
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "if": {
+      "track": "editorial"
+     },
+     "goto": "problems"
+    },
+    {
+     "if": {
+      "any": [
+       {
+        "q": "usedThisYear",
+        "group": [
+         "headless",
+         "git"
+        ]
+       },
+       {
+        "q": "architecture",
+        "anyRow": [
+         "headless",
+         "hybrid",
+         "git"
+        ]
+       },
+       {
+        "q": "usedThisYear",
+        "in": [
+         "static",
+         "aiBuilt"
+        ]
+       }
+      ]
+     },
+     "goto": "frontend"
+    },
+    {
+     "goto": "problems"
+    }
+   ]
+  },
+  {
+   "id": "frontend",
+   "section": "Frontend stack",
+   "heading": "Frontend stack",
+   "questions": [
+    {
+     "id": "frameworks",
+     "number": "Q36",
+     "type": "multi",
+     "label": "Which frameworks or site generators do your sites use?",
+     "required": true,
+     "options": [
+      {
+       "id": "nextjs",
+       "label": "Next.js"
+      },
+      {
+       "id": "astro",
+       "label": "Astro"
+      },
+      {
+       "id": "nuxt",
+       "label": "Nuxt"
+      },
+      {
+       "id": "sveltekit",
+       "label": "SvelteKit"
+      },
+      {
+       "id": "reactRouter",
+       "label": "React Router (formerly Remix)"
+      },
+      {
+       "id": "vite",
+       "label": "React or Vue with no framework (Vite)"
+      },
+      {
+       "id": "eleventy",
+       "label": "Eleventy"
+      },
+      {
+       "id": "hugo",
+       "label": "Hugo"
+      },
+      {
+       "id": "jekyll",
+       "label": "Jekyll"
+      },
+      {
+       "id": "gatsby",
+       "label": "Gatsby"
+      },
+      {
+       "id": "angular",
+       "label": "Angular"
+      },
+      {
+       "id": "serverFw",
+       "label": "Laravel, Rails, Django or a different server framework"
+      },
+      {
+       "id": "plain",
+       "label": "Plain HTML and JavaScript"
+      },
+      {
+       "id": "other",
+       "label": "Other",
+       "allowText": true,
+       "tags": true
+      }
+     ]
+    },
+    {
+     "id": "rendering",
+     "number": "Q37",
+     "type": "single",
+     "label": "How are most pages rendered?",
+     "required": true,
+     "options": [
+      {
+       "id": "static",
+       "label": "Static, at build time"
+      },
+      {
+       "id": "server",
+       "label": "On the server, for each request"
+      },
+      {
+       "id": "mix",
+       "label": "A mix of static and server"
+      },
+      {
+       "id": "browser",
+       "label": "In the browser only"
+      },
+      {
+       "id": "unsure",
+       "label": "I don't know"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "goto": "problems"
+    }
+   ]
+  },
+  {
+   "id": "problems",
+   "section": "Problems",
+   "heading": "Problems",
+   "questions": [
+    {
+     "id": "painPoints",
+     "number": "Q38",
+     "type": "multi",
+     "label": "What are your biggest problems with CMSs today?",
+     "help": "Select up to 3.",
+     "required": true,
+     "validation": {
+      "maxSelected": 3
+     },
+     "options": [
+      {
+       "id": "editing",
+       "label": "Editing experience for non-developers"
+      },
+      {
+       "id": "devForChanges",
+       "label": "Every change needs a developer"
+      },
+      {
+       "id": "learning",
+       "label": "Hard to learn"
+      },
+      {
+       "id": "brand",
+       "label": "Keeping the site on brand"
+      },
+      {
+       "id": "modelling",
+       "label": "Content modeling",
+       "visibleIf": {
+        "track": "full"
+       }
+      },
+      {
+       "id": "preview",
+       "label": "Preview of changes before publishing"
+      },
+      {
+       "id": "localization",
+       "label": "Localization"
+      },
+      {
+       "id": "media",
+       "label": "Media and images"
+      },
+      {
+       "id": "pricing",
+       "label": "Pricing"
+      },
+      {
+       "id": "plugins",
+       "label": "Plugin updates"
+      },
+      {
+       "id": "security",
+       "label": "Security"
+      },
+      {
+       "id": "migrations",
+       "label": "Migrations"
+      },
+      {
+       "id": "lockIn",
+       "label": "Vendor lock-in"
+      },
+      {
+       "id": "hosting",
+       "label": "Hosting",
+       "visibleIf": {
+        "track": "full"
+       }
+      },
+      {
+       "id": "performance",
+       "label": "Performance"
+      },
+      {
+       "id": "devTooling",
+       "label": "Developer experience",
+       "visibleIf": {
+        "track": "full"
+       }
+      },
+      {
+       "id": "collaboration",
+       "label": "Collaboration"
+      },
+      {
+       "id": "approvals",
+       "label": "Approval workflows"
+      },
+      {
+       "id": "other",
+       "label": "Other",
+       "allowText": true
+      },
+      {
+       "id": "nothing",
+       "label": "No problems",
+       "exclusive": true
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "goto": "ai"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "section": "AI",
+   "heading": "AI",
+   "questions": [
+    {
+     "id": "aiUses",
+     "number": "Q39",
+     "type": "multi",
+     "label": "What did you use AI for with your CMS in the last 12 months?",
+     "required": true,
+     "options": [
+      {
+       "id": "writing",
+       "label": "Writing or editing content"
+      },
+      {
+       "id": "translation",
+       "label": "Translation"
+      },
+      {
+       "id": "seo",
+       "label": "SEO metadata or image alt text"
+      },
+      {
+       "id": "images",
+       "label": "Making images"
+      },
+      {
+       "id": "pages",
+       "label": "Building pages or layouts"
+      },
+      {
+       "id": "models",
+       "label": "Designing content models or schemas",
+       "visibleIf": {
+        "track": "full"
+       }
+      },
+      {
+       "id": "code",
+       "label": "Generating templates or frontend code",
+       "visibleIf": {
+        "track": "full"
+       }
+      },
+      {
+       "id": "agent",
+       "label": "An AI agent that edits the site directly (Claude Code, Cursor or similar)"
+      },
+      {
+       "id": "other",
+       "label": "Other",
+       "allowText": true
+      },
+      {
+       "id": "none",
+       "label": "I did not use AI with a CMS",
+       "exclusive": true
+      }
+     ]
+    },
+    {
+     "id": "agentPublish",
+     "number": "Q40",
+     "type": "single",
+     "label": "Would you let an AI agent publish changes to your site without a person checking them?",
+     "required": true,
+     "options": [
+      {
+       "id": "all",
+       "label": "Yes, all changes"
+      },
+      {
+       "id": "small",
+       "label": "Yes, small changes (text, images)"
+      },
+      {
+       "id": "drafts",
+       "label": "No, only drafts that a person checks"
+      },
+      {
+       "id": "never",
+       "label": "No, agents must not change the site"
+      },
+      {
+       "id": "unknown",
+       "label": "I don't know"
+      }
+     ]
+    },
+    {
+     "id": "aiBarriers",
+     "number": "Q41",
+     "type": "multi",
+     "label": "What stops you from using more AI with your CMS?",
+     "help": "Select up to 3.",
+     "required": true,
+     "validation": {
+      "maxSelected": 3
+     },
+     "options": [
+      {
+       "id": "quality",
+       "label": "Quality of the output"
+      },
+      {
+       "id": "brand",
+       "label": "It does not match our brand or tone"
+      },
+      {
+       "id": "rules",
+       "label": "Company rules or legal risk"
+      },
+      {
+       "id": "privacy",
+       "label": "Data privacy"
+      },
+      {
+       "id": "cost",
+       "label": "Cost"
+      },
+      {
+       "id": "noFeatures",
+       "label": "My CMS has no good AI features"
+      },
+      {
+       "id": "noNeed",
+       "label": "I do not need more"
+      },
+      {
+       "id": "nothing",
+       "label": "Nothing",
+       "exclusive": true
+      }
+     ]
+    },
+    {
+     "id": "aeo",
+     "number": "Q42",
+     "type": "single",
+     "label": "In the last 12 months, did you change your content to perform better in AI answers?",
+     "help": "AEO (answer engine optimization): making content that AI tools such as ChatGPT, Perplexity and Google AI Overviews show in their answers.",
+     "required": true,
+     "options": [
+      {
+       "id": "main",
+       "label": "Yes, it is a main goal"
+      },
+      {
+       "id": "little",
+       "label": "Yes, a little"
+      },
+      {
+       "id": "planned",
+       "label": "Not yet, but we plan to"
+      },
+      {
+       "id": "no",
+       "label": "No"
+      },
+      {
+       "id": "unknown",
+       "label": "I don't know"
+      }
+     ]
+    }
+   ],
+   "next": [
+    {
+     "goto": "wrapUp"
+    }
+   ]
+  },
+  {
+   "id": "wrapUp",
+   "section": "Last questions",
+   "heading": "Last questions",
+   "always": true,
+   "questions": [
+    {
+     "id": "wish",
+     "number": "Q43",
+     "type": "longtext",
+     "label": "What is one thing that you want to change about CMSs?"
+    },
+    {
+     "id": "email",
+     "number": "Q44",
+     "type": "email",
+     "label": "Do you want the results? Type your email address.",
+     "help": "We keep your email apart from your answers. We use it only to send you the results."
+    }
+   ]
+  }
+ ]
+}

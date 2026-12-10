@@ -1,0 +1,45 @@
+question_id,number,section,type,question,help,max_answers,asked_if,published
+role,Q1,About you,single,What is your role?,,,,true
+years,Q2,About you,single,How many years of experience do you have with websites?,Building or managing websites.,,,true
+workplace,Q3,About you,single,Who do you make websites for?,,,,true
+orgSize,Q4,About you,single,How many people work at your company?,Freelancers: select “Only me”.,,Not personal or studying (Q3),true
+sites,Q5,About you,single,How many websites do you work on now?,,,,true
+region,Q6,About you,single,In which region do you live?,,,,true
+usesCms,Q7,About you,single,Have you built or managed websites with a CMS in the last 12 months?,,,,true
+contentInstead,Q8,No CMS this year,multi,How do you manage website content without a CMS?,,,,true
+whyNoCms,Q9,No CMS this year,multi,Why did you not use a CMS?,,,,true
+cmsKnown,Q10,Your experience,multi,Which CMSs have you heard about or used in the last 10 years?,,,,true
+experience,Q11,Each CMS,matrix,What is your experience with this CMS?,,,,true
+usedThisYear,Q12,"Your experience, last 12 months",multi,Which of these did you use in the last 12 months?,"Static site: hand-coded or made with a site generator. AI-built: made with Lovable, v0 or a similar tool.",,,true
+chooser,Q13,Each CMS,matrix,Who chose this CMS?,,,,true
+happiness,Q14,Each CMS,matrix,How happy are you with this CMS?,,,,true
+cmsComment,,Each CMS,longtext,What do you like or not like about this CMS?,,,,false
+architecture,Q15,Each CMS,matrix,What type of CMS is this CMS?,Select how you use it.,,"Typed or custom-built CMSs, not editors",true
+switch,Q16,Switching CMS,single,Have you switched to a different CMS in the last 12 months?,,,,true
+vendorChange,Q17,Switching CMS,multi,"In the last 12 months, did a change at a CMS company make you think about leaving it?",Select all that apply.,,,true
+switchKind,Q18,Switching CMS,single,What type of switch was it?,,,,true
+movedFrom,Q19,Switching CMS,single,Which CMS did you switch from?,"If you switched more than once, select the most important one.",,,true
+movedTo,Q20,Switching CMS,single,Which CMS did you switch to?,,,,true
+switchReasons,Q21,Switching CMS,multi,Why did you switch?,Select up to 3.,3,,true
+migrationEase,Q22,Switching CMS,scale,How easy was the migration?,,,Moved existing sites (Q18),true
+aiInMove,Q23,Switching CMS,multi,Did you use AI for the migration?,,,Moved existing sites (Q18),true
+triedOthers,Q24,Switching CMS,single,"Apart from the new CMS, did you try other CMSs?",,,,true
+triedCms,Q25,Trying CMSs,single,"In the last 12 months, which CMS did you try most seriously?",,,,true
+tryDepth,Q26,Trying CMSs,single,How far did you go with it?,,,,true
+tryReasons,Q27,Trying CMSs,multi,Why did you try it?,Select up to 3.,3,,true
+tryOutcome,Q28,Trying CMSs,single,What did you decide?,,,,true
+heldBack,Q29,Trying CMSs,longtext,What stops you from using it?,,,Did not decide to use the CMS (Q28),false
+editors,Q30,Content,single,Who edits the content of your sites?,,,,true
+editorCount,Q31,Content,single,How many people edit content on your sites?,,,,true
+wpEditor,Q32,Content,multi,Which editor do you use with WordPress?,Select all that you use.,,Used WordPress in the last 12 months,true
+pageTime,Q33,Content,single,"When you need a new landing page, how long does it take until it is live?",,,,true
+opinions,Q34,Content,matrix,How much do you agree?,,,,true
+hosting,Q35,Content,multi,Where do your sites run?,Select all that apply.,,Not editors,true
+frameworks,Q36,Frontend stack,multi,Which frameworks or site generators do your sites use?,,,,true
+rendering,Q37,Frontend stack,single,How are most pages rendered?,,,,true
+painPoints,Q38,Problems,multi,What are your biggest problems with CMSs today?,Select up to 3.,3,,true
+aiUses,Q39,AI,multi,What did you use AI for with your CMS in the last 12 months?,,,,true
+agentPublish,Q40,AI,single,Would you let an AI agent publish changes to your site without a person checking them?,,,,true
+aiBarriers,Q41,AI,multi,What stops you from using more AI with your CMS?,Select up to 3.,3,,true
+aeo,Q42,AI,single,"In the last 12 months, did you change your content to perform better in AI answers?","AEO (answer engine optimization): making content that AI tools such as ChatGPT, Perplexity and Google AI Overviews show in their answers.",,,true
+wish,Q43,Last questions,longtext,What is one thing that you want to change about CMSs?,,,,false

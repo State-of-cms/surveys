@@ -1,0 +1,69 @@
+cms_id,name,type
+wordpress,WordPress,Traditional
+drupal,Drupal,Traditional
+hubspot,HubSpot CMS,Traditional
+webflow,Webflow,Site builder
+bitrix,1C-Bitrix,Traditional
+aem,Adobe Experience Manager,Traditional
+joomla,Joomla,Traditional
+typo3,TYPO3,Traditional
+contentful,Contentful,Headless
+framer,Framer,Site builder
+tilda,Tilda,Site builder
+wix,Wix,Site builder
+squarespace,Squarespace,Site builder
+dle,DataLife Engine,Traditional
+sanity,Sanity,Headless
+blogger,Blogger,Traditional
+sitecore,Sitecore,Traditional
+storyblok,Storyblok,Headless
+liferay,Liferay,Traditional
+craft,Craft CMS,Traditional
+godaddy,GoDaddy Website Builder,Site builder
+dnn,DNN,Traditional
+prismic,Prismic,Headless
+kentico,Kentico Xperience,Traditional
+ghost,Ghost,Traditional
+optimizely,Optimizely CMS (Episerver),Traditional
+sitefinity,Progress Sitefinity,Traditional
+expressionengine,ExpressionEngine,Traditional
+duda,Duda,Site builder
+builderio,Builder.io,Headless
+mobirise,Mobirise,Site builder
+contao,Contao,Traditional
+pimcore,Pimcore,Traditional
+datocms,DatoCMS,Headless
+october,October CMS,Traditional
+concrete,Concrete CMS,Traditional
+spip,SPIP,Traditional
+brightspot,Brightspot,Traditional
+strapi,Strapi,Headless
+magnolia,Magnolia,Traditional
+weebly,Weebly,Site builder
+statamic,Statamic,Traditional
+umbraco,Umbraco,Traditional
+silverstripe,Silverstripe,Traditional
+plone,Plone,Traditional
+readdy,Readdy,Site builder
+processwire,ProcessWire,Traditional
+hygraph,Hygraph,Headless
+microcms,microCMS,Headless
+cmsms,CMS Made Simple,Traditional
+studio,STUDIO,Site builder
+kirby,Kirby,Traditional
+contentstack,Contentstack,Headless
+enonic,Enonic,Headless
+payload,Payload,Headless
+directus,Directus,Headless
+keystone,Keystone,Headless
+decap,Decap CMS,Git-based
+sveltia,Sveltia CMS,Git-based
+tina,TinaCMS,Git-based
+keystatic,Keystatic,Git-based
+cloudcannon,CloudCannon,Git-based
+frontmatter,Front Matter CMS,Git-based
+pagescms,Pages CMS,Git-based
+custom,Custom-built CMS,
+static,"Static site, no CMS",
+aiBuilt,"AI-built site, no CMS",
+otherCms,Other CMS,
